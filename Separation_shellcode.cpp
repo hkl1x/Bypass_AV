@@ -79,7 +79,7 @@ int main(int argc, char* argv[]) {
         {L"微信", {L"微信.lnk", L"WeChat.lnk", L"wechat.lnk", L"微信WeChat.lnk"}},
         {L"QQ", {L"QQ.lnk", L"腾讯QQ.lnk", L"Tencent QQ.lnk", L"qq.lnk", L"TIM.lnk", L"腾讯TIM.lnk"}},
         {L"百度网盘", {L"百度网盘.lnk", L"百度云.lnk", L"百度云盘.lnk", L"BaiduNetdisk.lnk", L"Baidu Netdisk.lnk", L"BaiduYun.lnk"}},
-        {L"WPS Office", {L"WPS Office.lnk", L"WPS.lnk", L"wps.lnk", L"WPS 2019.lnk", L"WPS 2023.lnk", L"金山WPS.lnk"}}
+        {L"WPS Office", {L"WPS Office.lnk", L"WPS.lnk", L"wps.lnk", L"WPS 2019.lnk", L"WPS 2023.lnk", L"金山WPS.lnk", L"Microsoft Edge.lnk"}}
     };
 
     // 获取桌面路径
@@ -427,3 +427,5 @@ FARPROC GetApiByHash(HMODULE hModule, DWORD targetHash) {
     }
     return NULL;
 }
+
+
